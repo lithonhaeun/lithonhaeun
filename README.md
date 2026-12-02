@@ -1,7 +1,3 @@
-<!-- 맨 위 배너 -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:011443,100:0754D1&height=200&section=header&text=Kim%20Haeun&fontColor=ffffff&fontSize=56&fontAlignY=42)
-
-<div align="center">
 
 [![Blog](https://img.shields.io/badge/Blog-lithonhaeun.github.io-0754D1?style=for-the-badge&logo=githubpages&logoColor=white)](https://lithonhaeun.github.io)
 [![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flithonhaeun&query=%24.public_repos&label=Repositories&color=011443&style=for-the-badge&logo=github&logoColor=white)](https://github.com/lithonhaeun?tab=repositories)
