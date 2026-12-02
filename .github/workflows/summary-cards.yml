@@ -17,3 +17,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+
+      # 블로그 색(크림 #fdfdf2 · 빨강 #ca1e08 · 잉크 #8e1606)으로 다시 칠하기
+      - name: Recolor stats card to blog theme
+        run: |
+          mkdir -p lithon-card
+          sed -e 's/#ffffff/#fdfdf2/g' -e 's/#e4e2e2/#ca1e08/g' -e 's/#586e75/#8e1606/g' \
+            profile-summary-card-output/default/3-stats.svg > lithon-card/stats.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          git add lithon-card
+          git diff --cached --quiet || git commit -m "Recolor stats card"
+          git push origin HEAD:main
