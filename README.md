@@ -33,6 +33,7 @@
 | [loveplacebo](https://github.com/lithonhaeun/loveplacebo) | 영화 촬영에 쓴 웹 페이지 | TypeScript |
 | [algorithm](https://github.com/lithonhaeun/algorithm) | 알고리즘 풀이 | C++ |
 | [blog](https://lithonhaeun.github.io) | 공부 기록, 일상 | GitHub Pages |
+| [끼록](https://github.com/orgs/Kkirok2026/repositories) | 학교 식단관련 영양관리 사이트(데이터베이스 수업 프로젝트) |React, Spring Boot, MySQL|
 
 ## stats
 
