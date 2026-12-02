@@ -1,45 +1,51 @@
+[![lithon](./banner.png)](https://lithonhaeun.github.io)
+
 <div align="center">
 
-[![Blog](https://img.shields.io/badge/Blog-lithonhaeun.github.io-0754D1?style=for-the-badge&logo=githubpages&logoColor=white)](https://lithonhaeun.github.io)
-[![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flithonhaeun&query=%24.public_repos&label=Repositories&color=011443&style=for-the-badge&logo=github&logoColor=white)](https://github.com/lithonhaeun?tab=repositories)
+[![Blog](https://img.shields.io/badge/blog-lithonhaeun.github.io-ca1e08?style=flat-square&labelColor=8e1606&logo=githubpages&logoColor=fdfdf2)](https://lithonhaeun.github.io)
+[![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flithonhaeun&query=%24.public_repos&label=repositories&color=ca1e08&labelColor=8e1606&style=flat-square&logo=github&logoColor=fdfdf2)](https://github.com/lithonhaeun?tab=repositories)
+[![Naver](https://img.shields.io/badge/naver-blog-ca1e08?style=flat-square&labelColor=8e1606&logo=naver&logoColor=fdfdf2)](https://blog.naver.com/s103174)
+
 [![Solved.ac](http://mazassumnida.wtf/api/v2/generate_badge?boj=ghaeun05)](https://solved.ac/ghaeun05)
 
 </div>
 
-## 🙋 About Me
+## about me
 
-- 🌱 필요한 건 직접 만들어 씁니다
-- ✍️ 공부한 내용은 [블로그](https://lithonhaeun.github.io)에 기록합니다
+필요한 건 직접 만들어 쓰고, 공부한 건 [블로그](https://lithonhaeun.github.io)에 정리해요.
+요즘은 GDGoC 백엔드 스터디랑 알고리즘 공부를 하고 있어요.
 
-## 🛠️ Tech Stack
+## tech stack
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,js,ts,html,css,notion,git,github&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,js,ts,html,css,notion,git,github&perline=8&theme=light)](https://skillicons.dev)
 
 </div>
 
-## 🧩 Projects · ![count](https://img.shields.io/badge/총-6개-0754D1?style=flat-square)
+## projects ![count](https://img.shields.io/badge/total-6-ca1e08?style=flat-square&labelColor=8e1606)
 
-<!-- 새 프로젝트는 표에 한 줄씩 추가하고, 위 배지의 숫자(6개)도 같이 올려 주세요 -->
-| 프로젝트 | 설명 | 기술 |
+| project | description | stack |
 |---|---|---|
-| [READY BOX](https://readybox-ops.vercel.app/) | 택배 서브터미널 상차 자동화 솔루션 · 팀 프로젝트 | Web · 3D 시뮬레이션 |
-| [Google Todolist Widget for Notion](https://github.com/lithonhaeun/Google_todolist_widget_for_Notion) | Google Tasks와 동기화되는 Notion용 할 일 위젯 | JavaScript |
-| [Notion Todolist Note Widget](https://github.com/lithonhaeun/Notion_todolist_note_Widget-public-) | 7일치 노트 형식의 Notion용 할 일 위젯 | JavaScript |
-| [loveplacebo](https://github.com/lithonhaeun/loveplacebo) | 영화 제작에 쓰인 웹 페이지 | TypeScript |
-| [algorithm](https://github.com/lithonhaeun/algorithm) | 알고리즘 풀이 기록 | C++ |
-| [Blog](https://lithonhaeun.github.io) | 공부한 내용을 정리한 곳 | GitHub Pages · CSS |
+| [READY BOX](https://readybox-ops.vercel.app/) | 택배 서브터미널 상차 자동화 (팀 프로젝트) | Web, 3D |
+| [Google Todolist Widget for Notion](https://github.com/lithonhaeun/Google_todolist_widget_for_Notion) | 노션에 넣는 구글 할 일 위젯 | JavaScript |
+| [Notion Todolist Note Widget](https://github.com/lithonhaeun/Notion_todolist_note_Widget-public-) | 일주일 단위로 보는 노션 할 일 위젯 | JavaScript |
+| [loveplacebo](https://github.com/lithonhaeun/loveplacebo) | 영화 촬영에 쓴 웹 페이지 | TypeScript |
+| [algorithm](https://github.com/lithonhaeun/algorithm) | 알고리즘 풀이 | C++ |
+| [blog](https://lithonhaeun.github.io) | 공부 기록, 일상 | GitHub Pages |
 
-
-## 📊 GitHub Stats
+## stats
 
 <div align="center">
 
-<!-- 아래 그림은 Actions가 매일 자동으로 갱신합니다 -->
-![stats](./profile-summary-card-output/default/3-stats.svg)
+![stats](./lithon-card/stats.svg)
 
 </div>
 
-<!-- 맨 아래 배너 -->
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0754D1,100:011443&height=110&section=footer)
+<br>
+
+<div align="center">
+
+<a href="https://lithonhaeun.github.io"><img src="https://lithonhaeun.github.io/assets/img/bear-study-small.png" width="72" alt="bear"></a>
+
+</div>
