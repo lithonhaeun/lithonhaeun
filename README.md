@@ -1,3 +1,4 @@
+<div align="center">
 
 [![Blog](https://img.shields.io/badge/Blog-lithonhaeun.github.io-0754D1?style=for-the-badge&logo=githubpages&logoColor=white)](https://lithonhaeun.github.io)
 [![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flithonhaeun&query=%24.public_repos&label=Repositories&color=011443&style=for-the-badge&logo=github&logoColor=white)](https://github.com/lithonhaeun?tab=repositories)
@@ -18,9 +19,9 @@
 
 </div>
 
-## 🧩 Projects · ![count](https://img.shields.io/badge/총-5개-0754D1?style=flat-square)
+## 🧩 Projects · ![count](https://img.shields.io/badge/총-6개-0754D1?style=flat-square)
 
-<!-- 새 프로젝트는 표에 한 줄씩 추가하고, 위 배지의 숫자(5개)도 같이 올려 주세요 -->
+<!-- 새 프로젝트는 표에 한 줄씩 추가하고, 위 배지의 숫자(6개)도 같이 올려 주세요 -->
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
 | [READY BOX](https://readybox-ops.vercel.app/) | 택배 서브터미널 상차 자동화 솔루션 · 팀 프로젝트 | Web · 3D 시뮬레이션 |
@@ -28,14 +29,15 @@
 | [Notion Todolist Note Widget](https://github.com/lithonhaeun/Notion_todolist_note_Widget-public-) | 7일치 노트 형식의 Notion용 할 일 위젯 | JavaScript |
 | [loveplacebo](https://github.com/lithonhaeun/loveplacebo) | 영화 제작에 쓰인 웹 페이지 | TypeScript |
 | [algorithm](https://github.com/lithonhaeun/algorithm) | 알고리즘 풀이 기록 | C++ |
-|[Blog](https://lithonhaeun.github.io)|rhd부한 내용을 정히한 곳| GitHub Pages.CSS|
+| [Blog](https://lithonhaeun.github.io) | 공부한 내용을 정리한 곳 | GitHub Pages · CSS |
 
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=lithonhaeun&show_icons=true&include_all_commits=true&title_color=0754D1&icon_color=0754D1&text_color=011443&border_radius=12)
+<!-- 아래 그림은 Actions가 매일 자동으로 갱신합니다 -->
+![stats](./profile-summary-card-output/default/3-stats.svg)
 
 </div>
 
