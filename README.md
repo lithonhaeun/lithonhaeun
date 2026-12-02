@@ -28,7 +28,7 @@
 | [Notion Todolist Note Widget](https://github.com/lithonhaeun/Notion_todolist_note_Widget-public-) | 7일치 노트 형식의 Notion용 할 일 위젯 | JavaScript |
 | [loveplacebo](https://github.com/lithonhaeun/loveplacebo) | 영화 제작에 쓰인 웹 페이지 | TypeScript |
 | [algorithm](https://github.com/lithonhaeun/algorithm) | 알고리즘 풀이 기록 | C++ |
-|[Blog}(https://lithonhaeun.github.io/posts/2026/11/30/%EC%BB%B4%ED%93%A8%ED%84%B0-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-HTTP,-DNS/#part-1-hypertext-transfer-protocol-http_|rhd부한 내용을 정히한 곳| GitHub Pages.CSS|
+|[Blog](https://lithonhaeun.github.io)|rhd부한 내용을 정히한 곳| GitHub Pages.CSS|
 
 
 ## 📊 GitHub Stats
