@@ -1,5 +1,5 @@
 <!-- 맨 위 배너 -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:011443,100:0754D1&height=200&section=header&text=Kim%20Haeun&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=불편한%20일을%20찾아%20직접%20만들어%20해결하는%20개발자&descSize=18&descAlignY=58)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:011443,100:0754D1&height=200&section=header&text=Kim%20Haeun&fontColor=ffffff&fontSize=56&fontAlignY=42)
 
 <div align="center">
 
@@ -11,8 +11,7 @@
 
 ## 🙋 About Me
 
-- 🛠️ 일상에서 불편한 점을 찾아 직접 도구로 만들어 해결하는 걸 좋아합니다
-- 🌱 GDGoC에서 백엔드를 공부하고, 알고리즘을 꾸준히 풀고 있습니다
+- 🌱 필요한 건 직접 만들어 씁니다
 - ✍️ 공부한 내용은 [블로그](https://lithonhaeun.github.io)에 기록합니다
 
 ## 🛠️ Tech Stack
