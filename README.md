@@ -10,18 +10,7 @@
 
 </div>
 
-## about me
 
-필요한 건 직접 만들어 쓰고, 공부한 건 [블로그](https://lithonhaeun.github.io)에 정리해요.
-요즘은 GDGoC 백엔드 스터디랑 알고리즘 공부를 하고 있어요.
-
-## tech stack
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=cpp,js,ts,html,css,notion,git,github&perline=8&theme=light)](https://skillicons.dev)
-
-</div>
 
 ## projects ![count](https://img.shields.io/badge/total-6-ca1e08?style=flat-square&labelColor=8e1606)
 
